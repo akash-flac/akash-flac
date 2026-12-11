@@ -1,7 +1,7 @@
 ## Hi there, I'm Akash!  👋
 
 - Backend Software Engineer
-- https://www.akash-maurya.tech/
+- [https://www.akash-maurya.tech/](https://portfolio-eleventy-three.vercel.app/)
 
 ![Profile views](https://komarev.com/ghpvc/?username=akash-flac)
 
